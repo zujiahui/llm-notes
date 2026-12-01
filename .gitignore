@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# PDF 等大文件（笔记里的引用图已在 assets/，PDF 原文不入库）
+*.pdf
+
+# Obsidian 本地配置（可选：如果想共享配置就注释掉这行）
+.obsidian/workspace*.json
