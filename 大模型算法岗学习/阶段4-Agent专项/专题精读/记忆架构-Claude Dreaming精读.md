@@ -1,3 +1,14 @@
+---
+title: 记忆架构-Claude Dreaming精读
+stage: 4
+stage_name: 专题精读
+tags:
+  - 精读
+  - 记忆
+  - dreaming
+  - Claude
+---
+
 # Agent 长期记忆架构：Claude 的 Dreaming 机制 —— 精读笔记
 
 > 来源文章：《The components of agent memory》（Anthropic 官方研究长文）

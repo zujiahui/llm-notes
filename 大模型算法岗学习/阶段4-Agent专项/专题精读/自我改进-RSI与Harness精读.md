@@ -1,3 +1,14 @@
+---
+title: 自我改进-RSI与Harness精读
+stage: 4
+stage_name: 专题精读
+tags:
+  - 精读
+  - RSI
+  - 自我改进
+  - harness
+---
+
 # RSI 与 Agent 持续执行/自我改进 —— 精读笔记
 
 > 来源文章：《RSI、Harness²、Claude 主循环以及 Super-agent，对近期 Agent 持续执行与自我改进技术的学习总结（万字）》

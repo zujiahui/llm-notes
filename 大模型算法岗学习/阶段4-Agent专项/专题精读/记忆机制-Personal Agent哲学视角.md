@@ -1,3 +1,13 @@
+---
+title: 记忆机制-Personal Agent哲学视角
+stage: 4
+stage_name: 专题精读
+tags:
+  - 精读
+  - 记忆
+  - 哲学
+---
+
 # Personal Agent 的记忆机制（哲学视角）—— 精读笔记
 
 > 来源文章：《哲学视角｜Personal Agent的记忆机制如何设计？》作者 Zerox在探索

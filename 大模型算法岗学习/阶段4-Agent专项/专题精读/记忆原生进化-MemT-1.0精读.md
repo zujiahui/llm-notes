@@ -1,3 +1,14 @@
+---
+title: 记忆原生进化-MemT-1.0精读
+stage: 4
+stage_name: 专题精读
+tags:
+  - 精读
+  - 记忆
+  - 原生记忆
+  - MemT
+---
+
 # MemT-1.0：Memory-Native Evolution —— 精读笔记
 
 > 论文：*MemT-1.0: Towards Memory-Native Evolution*（arXiv:2610.26825v2）
