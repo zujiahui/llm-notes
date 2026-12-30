@@ -248,3 +248,10 @@ Personal Agent 今年爆发（OpenClaw、Grok Bot、Meta Muse、OpenAI Dots、Ma
 - McClelland, McNaughton & O'Reilly（1995）《Why There Are Complementary Learning Systems in the Hippocampus and Neocortex》
 - Park et al.（UIST 2023）Generative Agents；Lin et al.（2025）Sleep-time Compute
 - Dong et al.（2025）MINJA 记忆注入攻击；SteeM（ACL 2026）记忆锚定；RD-Forget（2026）存用分离
+
+
+---
+
+## 阅读导航与关联
+
+- [[大模型算法岗学习/阶段4-Agent专项/专题精读/README|Agent 专题精读目录]]

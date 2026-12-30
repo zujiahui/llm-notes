@@ -346,3 +346,10 @@ $$S_t = \Big(I - (\sqrt{b_t}\odot k_t)^\top(\sqrt{b_t}\odot k_t)\Big) D_t S_{t-1
 - **效率（128K 上下文）**：端到端推理约 **1.86× 加速**，持久存储相比全上下文 KV cache **减少 66×**（256K 下仅 40 MiB vs 5.061 GiB）。
 - **记忆基准**：在 MemBench、ImplicitMemBench、PersonaMem、LoCoMo、MemOps 等 11 个基准上，平均优于参数记忆基线，且与检索增强方法相当，同时基本保持通用能力。
 - **附录 C 稳定性结论**：原始 GDN-2 需 $d < 0.866$（半衰期仅约 4.82 token）才能稳定；对称化修正后得到非扩张更新，无需牺牲长程记忆。
+
+
+---
+
+## 阅读导航与关联
+
+- [[大模型算法岗学习/阶段4-Agent专项/专题精读/README|Agent 专题精读目录]]

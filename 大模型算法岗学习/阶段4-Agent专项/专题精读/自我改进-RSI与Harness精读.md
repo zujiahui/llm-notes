@@ -299,3 +299,10 @@ Inline/Spill 类比操作系统的**虚拟内存换页**，但本质差异：
 - **Terminal-RSI**：Qwen3.8-27B，四基准 Mean@3 从 20.68%→50.58%；Terminal-Bench 2.0 单基准有回退（50.56%→48.31%→51.69%→51.31%）。
 - **Claude**：多 MCP 工具 schema 初始约 55k token，Tool Search 砍 85%+；多 Agent Research 的 token 总量约是单轮的 15 倍。
 - **DeepSeek Super-agent**：前台命令 5 秒阈值转后台；研究原型仅覆盖单 GitHub 仓库场景，BYOM 分布式调度与独立 Watchdog 属远期构想。
+
+
+---
+
+## 阅读导航与关联
+
+- [[大模型算法岗学习/阶段4-Agent专项/专题精读/README|Agent 专题精读目录]]

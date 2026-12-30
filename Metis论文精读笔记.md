@@ -1,3 +1,18 @@
+---
+title: Metis：Memory Foundation Model —— 精读笔记
+stage: 4
+stage_name: Agent专项
+source_title: 'Metis: Memory Foundation Model'
+source_url: https://arxiv.org/abs/2607.26760v2
+tags:
+  - 精读
+  - 论文
+  - Metis
+  - 记忆
+  - agent
+  - 面试
+---
+
 # Metis：Memory Foundation Model —— 精读笔记
 
 > 论文：*Metis: Memory Foundation Model*（arXiv:2607.26760v2）
@@ -410,3 +425,12 @@ query 换成 key₂ 方向：$Q = [0, 1]$。
 - **实验**：在 MemOps、LoCoMo (Gold)、NextMem 等基准上，no-context 设定下显著优于 Temp-LoRA、δ-Mem 等基线；并做了消融、OOD、低秩、跨骨干（Llama / Gemma）迁移等分析。
 - **局限性**：长程任务性能退化（固定大小参数压缩导致信息丢失）；语义相似事实偶尔在潜在空间中混淆。
 - **代码/模型**：https://github.com/MemTensor/Metis ；https://huggingface.co/collections/IAAR-Shanghai/metis
+
+
+---
+
+## 阅读导航与关联
+
+- [[大模型算法岗学习/学习笔记总览|学习笔记总览]]
+- [[大模型算法岗学习/阶段4-Agent专项/4.4-Agent记忆|Agent 记忆：工程实现与原生记忆对照]]
+- [[大模型算法岗学习/阶段4-Agent专项/专题精读/记忆原生进化-MemT-1.0精读|MemT-1.0：原生记忆的后续专题]]

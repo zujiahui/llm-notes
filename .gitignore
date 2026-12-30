@@ -6,3 +6,19 @@
 
 # Obsidian 本地配置（可选：如果想共享配置就注释掉这行）
 .obsidian/workspace*.json
+
+# Obsidian 插件安装文件与运行数据（可能含API密钥、会话与本地缓存）
+.obsidian/plugins/
+
+# Smart Composer 的聊天／向量索引缓存
+.smtcmp_json_db/
+.smtcmp_vector_db*
+
+# 本地凭据与Python运行缓存
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
